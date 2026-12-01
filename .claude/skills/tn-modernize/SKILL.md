@@ -15,6 +15,8 @@ The deterministic steps live in bp-assistant (`scripts/tn-modernize/`). This fol
 | `claims-prompt.md` | `claims.js`, Haiku | List the separate pieces of information in each old note |
 | `judge-prompt.md` | `claims.js`, Haiku | For each claim, the probability the new note still makes it |
 
+`guidance.json` lists, per issue, sections of the note-writing skills (`issue-identification/`, `tn-writer/`) that help the writer fill a slot the old note implies but does not state, such as a metaphor's point of comparison. Paths are relative to `.claude/skills/`. A section is its heading line through the line before the next heading of the same or higher level. `rewrite.mjs` sends the joined text as `guidance[issue]`, once per issue per batch like `templates`, and includes it in the prompt hash. To cover another issue, add a row here. Do not copy the text.
+
 jev (TypeSafe's typed-decision model) is the primary claim judge. It takes the claims as yes/no questions and needs no prompt file. On the October 2026 pilot it caught 79% of seeded information losses at the 0.8 threshold, against 49% for the Haiku judge, so Haiku runs only as a second opinion (`--judge both`). Its key is `TYPESAFE_API_KEY_TN_MODERNIZE` in `~/.config/ai-keys.env`.
 
 ## What is never touched
