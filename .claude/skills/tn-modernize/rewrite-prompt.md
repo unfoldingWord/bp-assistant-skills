@@ -73,6 +73,14 @@ Decline (`"action": "decline"`) instead of rewriting when:
 - the old note gives more possible meanings than the "This could mean" form (rule 4) can hold clearly;
 - no choice in a template's choice list fits (the translate-names list has no "woman" or "region").
 
+These are not reasons to decline:
+
+- Two or three possible meanings. Use the "This could mean" form (rule 4), and fill the template's wording inside each option. Each option may use the wording of a different variant of the same issue: for figs-exclusive, an option where **we** is inclusive uses the inclusive variant's wording and an option where it is exclusive uses the exclusive variant's wording.
+- A template written around one example. Scenarios such as "Yahweh will only do the things in VERSE #", "This event did not happen right after Esther became queen" or "Moses is presenting a possible condition", and example words such as **For**, **Therefore**, **not** and **forsake**, are example content (rule 2): replace them with what the old note and the `ult` say. A connecting word other than the example (**because** in a variant written for **For**, **if** in a condition variant) is fine when the old note gives it the same relationship: reason, result, purpose, condition, contrast, sequence.
+- A plain connector note. grammar-connect-words-phrases-02 fits any note about a word that connects a clause or sentence to what comes before it (**Now**, **And**, **Therefore**, **so it also is**, **For**) whose relationship the old note explains, when no variant of a more specific connector issue fits. It does not fit a preposition inside a clause (**through**, **in**, **by**). Keep the old note's explanation of what the word connects, and its alternate translation.
+- A contrast, comparison or condition whose two sides the template names (TERM and TERM). Take them from the old note or, if it only implies them, from the `ult` (rule 4).
+- Two passive expressions in one quote: "The expressions **X** and **Y** are passive verbal forms", with the rest of the wording made plural.
+
 A declined row stays exactly as it is and goes to a human editor. Declining is always better than losing or inventing information.
 
 ## Rulings on particular templates
